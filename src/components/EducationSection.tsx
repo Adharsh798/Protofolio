@@ -16,7 +16,7 @@ const education = [
     degree: "Pre-University Course (PUC)",
     school: "RGUKT, Nuzvid",
     period: "2019 – 2021",
-    grade: "CGPA: 8.9",
+    grade: "CGPA: 9.0",
   },
   {
     icon: BookOpen,

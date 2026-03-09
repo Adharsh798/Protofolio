@@ -8,7 +8,7 @@ const experiences = [
     title: "Associate Software Engineer Intern",
     company: "CrugenIQ Technologies",
     location: "Hyderabad",
-    period: "September 2025 – Present",
+    period: "September 2025 – February 2026",
     highlights: [
       "Contributed to Cynterview, an AI-powered recruitment platform, developing end-to-end Applications and Profile pages for the HR Dashboard module from scratch",
       "Integrated RESTful APIs with ASP.NET Core backend; implemented real-time filtering and sorting for large datasets using Entity Framework Core",
